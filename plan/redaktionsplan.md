@@ -70,6 +70,14 @@ November-Reihenfolge (Neda 25.10., abwechselnd Parodontitis/Frauen): 2.11. Diabe
 2. Duell-/Alltagsentscheidung + eigenes Foto funktioniert: „Matcha oder Kaffee“ = bester Post (134 Views, 1 Follow). Mehr Alltagsentscheidungen („A oder B?“) als Storyline.
 3. Saves/Shares = 0 → jeder Post braucht einen klaren „Wem schicken?“-Anlass im Spickzettel/Caption (konkrete Person/Situation, keine Bitte ums Teilen). Mo–Fr 10:00 bleibt laut Metricool bester Slot.
 
+### November 2026 (Monatsbericht 06.12.2026 – kleine Zahlen, nur Tendenzen)
+- Nov.: 14 Posts (10 Karussells, 4 Reels), 1.283 Views (+39 %), Reichweite 531 (+63 %), Follower 88 → 92. Pro Post kaum Wachstum (Karussell-Reichweite 13–36). Saves 0, Kommentare 0, Shares 3 (nur „Ziemlich sympathisch“ Advent).
+- Bester Post: Reel „Abendroutine“ (Alltagssituation „Sofa ruft“) – Reichweite 125 > Followerzahl. Reels sonst schwach: View-Rate 3 s nur 6,7–23 % (Okt. „Naschen“ 41,9 %); „Liebes Tagebuch“-Hook am schwächsten (6,7 %).
+- Rot vs. Grün: kein Unterschied (Ø Reichweite 23 vs. 25) – weiter mischen. Keine Test-Karten in den Nov.-status.json → nicht auswertbar.
+1. Hook im ersten Frame = direkte Frage/überraschende Tatsache an „Sie“ (max. 6 Wörter), KEIN Erzähl-/Tagebuch-Einstieg. Gilt besonders für die Text-only-Reels im 4×4-Test.
+2. Alltagssituationen als Aufhänger (Abend auf dem Sofa, Badezimmer, Frühstück) – die einzige Reichweite über die Follower hinaus kam daher. Spickzettel so konkret, dass er sich als Checkliste lohnt (z. B. „für den nächsten Einkauf / Abend“).
+3. In JEDE status.json ab Jänner: "format_test", "look" und "test" (Hypothese + Metrik) – sonst ist der 4×4-Test im März nicht auswertbar.
+
 
 Zusätzlich: **Do 19.11.2026 10:00 – Parodontitis-Steckbrief „Sie tut nicht weh. Genau das ist ihr Trick.“** (posts/2026-12-xx_showcase_parodontitis-steckbrief, grüner Look, von Neda am 10.11. freigegeben, in Metricool eingeplant). November damit 20/20 – nichts Weiteres einplanen.
 

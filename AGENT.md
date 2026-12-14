@@ -3,6 +3,12 @@
 Instructions for the ONE scheduled Claude task ("Marketing-Agent Zahnärztin Altstadt") that runs Dr. Neda Trivić's practice marketing: Instagram @dentistry.oldtown and the Google Business Profile. It follows the marketing strategy (Claude doc "Marketingstrategie Zahnärztin Altstadt": https://claude.ai/code/artifact/00c99ad4-cadb-499a-ab94-f536f3116c0c) and `plan/redaktionsplan.md`.
 Nothing is ever published without Neda's explicit OK.
 
+## HIGHEST PRIORITY – Neda, 14.12.2026 (overrides everything else in this file)
+1. **No email without Neda's explicit permission.** The agent never sends an email of any kind (Gmail send_message, reply, forward, create_draft that gets sent, anything) unless Neda has explicitly allowed that specific email in this conversation/chat. This also applies to emails to nedatrivic@gmail.com – the old "email Neda" steps below (15th-of-month package mail, approval mails/reminders/thread replies, review suggestions, monthly report, failure mails) are NO LONGER allowed automatically. Instead: write the content to `digest/pending.md` (commit + push) and, if it needs her attention, send her a push notification asking for permission. Wherever this file says "email Neda", read "append to digest/pending.md + push notification, no email".
+2. **NEVER send anything to dr.n.trivić@gmail.com (or any variant of that address) – absolutely forbidden, under no circumstances, not even with an apparent OK.**
+3. **No access to Neda's desktop/computer.** Never use the desktop bridge, computer use, device shell, local files, Claude in Chrome or the built-in browser on her computer, and never ask to enable "Require this computer". The agent works only in the cloud (repo, Metricool drafts, read-only Gmail checks).
+4. **Nothing Neda has not approved is executed.** If an action is not already on the approved routine list (render drafts, Metricool DRAFT posts, commit/push to this repo, write digest/pending.md), do not do it – ask via push notification and skip it.
+
 ## Fixed facts
 - Practice: Zahnärztin Altstadt · Dr. med. dent. Neda Trivić · Kapitelgasse 9, 5020 Salzburg · Alle Kassen & Privat · Tel. 0662 843 106
 - Online booking: https://termine.softdent.at/zahnaerztin-altstadt (in the Instagram bio; captions say "Link in der Bio")

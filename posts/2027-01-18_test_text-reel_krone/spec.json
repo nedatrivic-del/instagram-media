@@ -1,0 +1,30 @@
+{
+ "layout": "brief",
+ "seed": 31,
+ "pages": [
+  {
+   "title": "Haben Sie eine Krone?",
+   "body": "Dann sollten Sie das hier wissen.\n\nEs sagt Ihnen nur fast niemand …",
+   "duration": 2.8,
+   "title_size": 92
+  },
+  {
+   "title": null,
+   "body": "… die Krone selbst bekommt *keine* *Karies.*\n\nDer Zahn darunter schon.",
+   "duration": 3.8,
+   "size": 92
+  },
+  {
+   "title": null,
+   "body": "Es kommt auf den *Rand* an: dort, wo Krone und Zahnfleisch sich treffen.\n\n✓ Sanft *entlangputzen.*\n\n✓ Abends auch die *Zwischenräume.*",
+   "duration": 5.6
+  },
+  {
+   "title": null,
+   "body": "Kleiner Rand, *große* *Wirkung.*\n\nFür heute Abend merken!",
+   "duration": 3.6,
+   "sign": true,
+   "size": 92
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "date": "2027-01-13",
+ "time": "10:00",
+ "slot": "Mi 10:00 · 4×4-Test",
+ "title": "So, nicht so: Zähneputzen um 6:45 Uhr",
+ "format": "carousel",
+ "status": "awaiting_approval",
+ "approval_channel": "chat-batch",
+ "look": "brief",
+ "format_test": "so_nicht_so",
+ "test": {
+  "hypothesis": "Alltagsszene (Badezimmer, 6:45 Uhr) erreicht mehr Nicht-Follower als ein Fachthema.",
+  "metric": "shares"
+ },
+ "demand": "Die meisten putzen täglich, aber niemand hat ihnen Griff und Richtung je gezeigt.",
+ "share_with": "an den Partner, der morgens schrubbt",
+ "alt_hook": "Halten Sie die Zahnbürste wie einen Stift?",
+ "media": [
+  "slide_1.jpg",
+  "slide_2.jpg",
+  "slide_3.jpg",
+  "slide_4.jpg",
+  "slide_5.jpg",
+  "slide_6.jpg"
+ ],
+ "story": "story.jpg",
+ "metricool_id": null,
+ "metricool_uuid": null,
+ "isAiGenerated": false,
+ "sources": [
+  "https://www.nau.ch/news/europa/bei-kronen-besonders-den-rand-pflegen-65786004"
+ ],
+ "neda_check": "Vor dem Frühstück putzen = Nedas Empfehlung (25.10.2026). Stift-Griff: bitte fachlich bestätigen, keine eigene Quelle geöffnet."
+}

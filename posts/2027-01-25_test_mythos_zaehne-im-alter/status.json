@@ -1,0 +1,33 @@
+{
+ "date": "2027-01-25",
+ "time": "10:00",
+ "slot": "Mo 10:00 · 4×4-Test",
+ "title": "Mythos: Im Alter fallen die Zähne eben aus?",
+ "format": "carousel",
+ "status": "awaiting_approval",
+ "approval_channel": "chat-batch",
+ "look": "brief",
+ "format_test": "mythos",
+ "test": {
+  "hypothesis": "Familien-Bezug („Oma hat gesagt“) wird eher weitergeschickt als ein Symptom-Thema.",
+  "metric": "shares"
+ },
+ "demand": "Viele 50+ halten Zahnverlust für unvermeidlich und warten ab.",
+ "share_with": "an Eltern und Großeltern",
+ "alt_hook": "Haben Zähne ein Ablaufdatum?",
+ "media": [
+  "slide_1.jpg",
+  "slide_2.jpg",
+  "slide_3.jpg",
+  "slide_4.jpg",
+  "slide_5.jpg"
+ ],
+ "story": "story.jpg",
+ "metricool_id": null,
+ "metricool_uuid": null,
+ "isAiGenerated": false,
+ "sources": [
+  "https://cdc.gov/oral-health/about/about-tooth-loss.html",
+  "https://newsinhealth.nih.gov/node/601"
+ ]
+}

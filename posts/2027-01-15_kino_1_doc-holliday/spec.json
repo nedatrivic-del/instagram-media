@@ -1,0 +1,121 @@
+{
+ "theme": "kino",
+ "episode": 1,
+ "title": "Zahnarzt im Kino 1 – Doc Holliday",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "Ein Westernheld",
+     "size": 104
+    },
+    {
+     "text": "war Zahnarzt.",
+     "size": 120,
+     "bold": true,
+     "red": true
+    }
+   ],
+   "sub": "Kein Scherz. Wahre Geschichte."
+  },
+  {
+   "type": "statement",
+   "kicker": "Die wahre Geschichte",
+   "lines": [
+    {
+     "text": "Doc Holliday",
+     "size": 120,
+     "bold": true,
+     "red": true
+    },
+    {
+     "text": "aus „Tombstone“",
+     "size": 100
+    }
+   ],
+   "body": "Den berühmten Westernhelden gab es wirklich. 1872 schloss er sein Studium der Zahnmedizin ab."
+  },
+  {
+   "type": "statement",
+   "kicker": "Darum „Doc“",
+   "lines": [
+    {
+     "text": "Erst Bohrer,",
+     "size": 110
+    },
+    {
+     "text": "dann Colt.",
+     "size": 110,
+     "bold": true,
+     "red": true
+    }
+   ],
+   "body": "Wegen einer Lungenkrankheit zog er in den trockenen Westen. Auch dort behandelte er Zähne – und spielte Karten."
+  },
+  {
+   "type": "statement",
+   "kicker": "Bei uns zum Glück",
+   "lines": [
+    {
+     "text": "Keine Duelle.",
+     "size": 110,
+     "bold": true,
+     "red": true
+    },
+    {
+     "text": "Nur Zeit für Sie.",
+     "size": 110
+    }
+   ],
+   "body": "Und eine Erklärung, bevor es losgeht."
+  },
+  {
+   "type": "tips",
+   "kicker": "Ihr Spickzettel",
+   "lines": [
+    {
+     "text": "Frieden mit dem",
+     "size": 96
+    },
+    {
+     "text": "Zahnarztstuhl",
+     "size": 110,
+     "bold": true,
+     "red": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Nervös? Sagen Sie es gleich.",
+     "sub": "Sie sind damit nicht allein."
+    },
+    {
+     "title": "Ein Zeichen ausmachen",
+     "sub": "Hand heben heißt: kurze Pause."
+    },
+    {
+     "title": "Nachfragen ist erwünscht",
+     "sub": "Auch zweimal."
+    }
+   ]
+  },
+  {
+   "type": "close",
+   "lines": [
+    {
+     "text": "Nächste Woche:",
+     "size": 96
+    },
+    {
+     "text": "Ein Zahnarzt mit Kutsche.",
+     "size": 96,
+     "bold": true,
+     "red": true,
+     "maxw": 800
+    }
+   ],
+   "body": "Folgen Sie uns, damit Sie Folge 2 nicht verpassen."
+  }
+ ]
+}

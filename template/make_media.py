@@ -188,6 +188,7 @@ class Builder:
             SLATE, RED, SAGE = (247, 239, 222), (236, 112, 96), (214, 178, 110)
         elif THEME == "kino":
             SLATE, RED, SAGE = (240, 232, 214), (226, 74, 64), (238, 196, 92)
+            if not spec.get("accent"): ACCENT = RED   # approved bright cinema red (drafts/kino_muster)
         s.spec, s.H = spec, H
         s.reel = H == 1920
         s.bg = make_bg(H)
@@ -309,7 +310,7 @@ class Builder:
             d.text((480, y0 + 262), "Dr. med. dent. Neda Trivić", font=fira(34, "Regular"), fill=INK + (a,))
             d.text((480, y0 + 306), "Alle Kassen & Privat", font=fira(32, "Light"), fill=INK + (a,))
             d.text((130, y0 + 395), "Kapitelgasse 9 · Salzburger Altstadt", font=fira(38, "Light"), fill=INK + (a,))
-            d.text((130, y0 + 445), "Terminvereinbarung online:", font=fira(38, "Medium"), fill=ACCENT + (a,))
+            d.text((130, y0 + 445), "Terminvereinbarung online:", font=fira(38, "Medium"), fill=(BRAND_RED if THEME == "kino" else ACCENT) + (a,))
             d.rounded_rectangle([130, y0 + 503, W - 130, y0 + 575], radius=36, fill=INK + (a,))
             txt = "termine.softdent.at/zahnaerztin-altstadt"; ff = fira(34, "Regular")
             d.text(((W - d.textlength(txt, font=ff)) / 2, y0 + 517), txt, font=ff, fill=(255, 255, 255, a))

@@ -1,0 +1,35 @@
+{
+ "date": "2027-01-22",
+ "time": "10:00",
+ "slot": "Fr 10:00 · Zahnarzt im Kino",
+ "title": "Zahnarzt im Kino 2 – Django Unchained",
+ "format": "carousel",
+ "status": "awaiting_approval",
+ "approval_channel": "chat-batch",
+ "look": "kino",
+ "test": {
+  "hypothesis": "Bekannter Film + österreichischer Bezug (Waltz) wird eher weitergeschickt.",
+  "metric": "shares"
+ },
+ "demand": "Was muss ich zum Termin mitbringen? – verpackt in eine Filmgeschichte.",
+ "share_with": "an Tarantino-Fans",
+ "alt_hook": "Seit fünf Jahren kein Patient.",
+ "media": [
+  "slide_1.jpg",
+  "slide_2.jpg",
+  "slide_3.jpg",
+  "slide_4.jpg",
+  "slide_5.jpg",
+  "slide_6.jpg"
+ ],
+ "story": "story.jpg",
+ "metricool_id": null,
+ "metricool_uuid": null,
+ "isAiGenerated": false,
+ "sources": [
+  "https://www.gradesaver.com/django-unchained/study-guide/summary-the-introduction-and-the-brittle-brothers",
+  "https://scrapsfromtheloft.com/movies/django-unchained-transcript/",
+  "https://waring.library.musc.edu/exhibits/macaulay/itinerant.php"
+ ],
+ "neda_check": "Zahn auf der Kutsche: aus Nedas Idee/Filmkenntnis, in den geöffneten Quellen nur „cart“ belegt. Hook mit Globus-Foto aus der Praxis statt Porträt."
+}

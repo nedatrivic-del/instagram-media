@@ -1,0 +1,107 @@
+{
+ "theme": "kino",
+ "episode": 3,
+ "title": "Zahnarzt im Kino 3 – The Sisters Brothers",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "Ein Revolverheld",
+     "size": 110
+    },
+    {
+     "text": "entdeckt die Zahnbürste.",
+     "size": 96,
+     "bold": true,
+     "red": true,
+     "maxw": 900
+    }
+   ],
+   "sub": "Und ist begeistert.",
+   "photo": "photos/team/modell_zahnbuerste_sw.jpg",
+   "photo_y": 0.62
+  },
+  {
+   "type": "statement",
+   "kicker": "„The Sisters Brothers“ (2018)",
+   "lines": [
+    {
+     "text": "Wilder Westen,",
+     "size": 110
+    },
+    {
+     "text": "1851.",
+     "size": 120,
+     "bold": true,
+     "red": true
+    }
+   ],
+   "body": "Revolverheld Eli hält zum ersten Mal eine Zahnbürste in der Hand. Samt Pulver und Anleitung."
+  },
+  {
+   "type": "statement",
+   "kicker": "Das AHA",
+   "lines": [
+    {
+     "text": "Damals Luxus,",
+     "size": 110,
+     "bold": true,
+     "red": true
+    },
+    {
+     "text": "heute ganz normal.",
+     "size": 110
+    }
+   ],
+   "body": "Zahnpasta aus der Tube gibt es erst seit gut 130 Jahren. Davor putzte man mit Pulver – wenn überhaupt."
+  },
+  {
+   "type": "tips",
+   "kicker": "Ihr Spickzettel",
+   "lines": [
+    {
+     "text": "Zeit für",
+     "size": 110
+    },
+    {
+     "text": "eine neue Bürste?",
+     "size": 104,
+     "bold": true,
+     "red": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Borsten stehen ab?",
+     "sub": "Dann hat sie ausgedient."
+    },
+    {
+     "title": "Drei Monate vorbei?",
+     "sub": "Zeit für eine frische."
+    },
+    {
+     "title": "Beim Kauf: weiche Borsten",
+     "sub": "Ihr Zahnfleisch sagt danke."
+    }
+   ]
+  },
+  {
+   "type": "close",
+   "lines": [
+    {
+     "text": "Nächste Woche:",
+     "size": 96
+    },
+    {
+     "text": "Luzie, der Schrecken der Straße.",
+     "size": 92,
+     "bold": true,
+     "red": true,
+     "maxw": 850
+    }
+   ],
+   "body": "Folgen Sie uns, damit Sie Folge 4 nicht verpassen."
+  }
+ ]
+}

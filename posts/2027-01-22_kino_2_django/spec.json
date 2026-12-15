@@ -1,0 +1,123 @@
+{
+ "theme": "kino",
+ "episode": 2,
+ "title": "Zahnarzt im Kino 2 – Django Unchained",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "Ein Zahnarzt",
+     "size": 120
+    },
+    {
+     "text": "mit Kutsche.",
+     "size": 120,
+     "bold": true,
+     "red": true
+    }
+   ],
+   "sub": "Samt Riesenzahn auf dem Dach.",
+   "photo": "posts/2027-01-22_kino_2_django/hook_globus.jpg",
+   "photo_y": 0.5
+  },
+  {
+   "type": "statement",
+   "kicker": "„Django Unchained“ (2012)",
+   "lines": [
+    {
+     "text": "Darf ich vorstellen?",
+     "size": 92
+    },
+    {
+     "text": "Dr. Schultz.",
+     "size": 120,
+     "bold": true,
+     "red": true
+    }
+   ],
+   "body": "Texas, 1858: Dr. King Schultz kommt angefahren. Auf seiner Kutsche wackelt ein großer Zahn."
+  },
+  {
+   "type": "statement",
+   "kicker": "Die Überraschung",
+   "lines": [
+    {
+     "text": "Seit fünf Jahren",
+     "size": 104
+    },
+    {
+     "text": "kein Patient.",
+     "size": 120,
+     "bold": true,
+     "red": true
+    }
+   ],
+   "body": "Der Zahn auf dem Dach ist längst nur noch Tarnung. Dr. Schultz hat den Beruf gewechselt."
+  },
+  {
+   "type": "statement",
+   "kicker": "Das AHA",
+   "lines": [
+    {
+     "text": "Früher kam der",
+     "size": 104
+    },
+    {
+     "text": "Zahnarzt zu Ihnen.",
+     "size": 104,
+     "bold": true,
+     "red": true
+    }
+   ],
+   "body": "Im Amerika des 19. Jahrhunderts reisten manche Zahnärzte wirklich von Ort zu Ort."
+  },
+  {
+   "type": "tips",
+   "kicker": "Ihr Spickzettel",
+   "lines": [
+    {
+     "text": "Reisegepäck",
+     "size": 110,
+     "bold": true,
+     "red": true
+    },
+    {
+     "text": "für Ihren Termin",
+     "size": 100
+    }
+   ],
+   "items": [
+    {
+     "title": "e-card",
+     "sub": "Der Klassiker."
+    },
+    {
+     "title": "Liste Ihrer Medikamente",
+     "sub": "Am einfachsten: ein Foto am Handy."
+    },
+    {
+     "title": "Ihre Fragen",
+     "sub": "Kurz notiert, nichts vergessen."
+    }
+   ]
+  },
+  {
+   "type": "close",
+   "lines": [
+    {
+     "text": "Nächste Woche:",
+     "size": 96
+    },
+    {
+     "text": "Ein Revolverheld putzt Zähne.",
+     "size": 92,
+     "bold": true,
+     "red": true,
+     "maxw": 850
+    }
+   ],
+   "body": "Folgen Sie uns, damit Sie Folge 3 nicht verpassen."
+  }
+ ]
+}

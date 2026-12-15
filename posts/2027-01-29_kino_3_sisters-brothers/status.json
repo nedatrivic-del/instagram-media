@@ -1,0 +1,33 @@
+{
+ "date": "2027-01-29",
+ "time": "10:00",
+ "slot": "Fr 10:00 · Zahnarzt im Kino",
+ "title": "Zahnarzt im Kino 3 – The Sisters Brothers",
+ "format": "carousel",
+ "status": "awaiting_approval",
+ "approval_channel": "chat-batch",
+ "look": "kino",
+ "test": {
+  "hypothesis": "Einkaufs-Spickzettel in einer Filmgeschichte wird eher gespeichert als ein reiner Tipp-Post.",
+  "metric": "saves"
+ },
+ "demand": "Erinnerung an den Bürstenwechsel, ohne zu belehren.",
+ "share_with": "an alle mit einer zerzausten Zahnbürste",
+ "alt_hook": "Wilder Westen, erste Zahnbürste.",
+ "media": [
+  "slide_1.jpg",
+  "slide_2.jpg",
+  "slide_3.jpg",
+  "slide_4.jpg",
+  "slide_5.jpg"
+ ],
+ "story": "story.jpg",
+ "metricool_id": null,
+ "metricool_uuid": null,
+ "isAiGenerated": false,
+ "sources": [
+  "https://www.npr.org/2018/09/21/650508443/two-movies-set-a-century-ago-capture-the-coming-of-modern-age",
+  "https://www.2filmcritics.com/amp/the-sisters-brothers"
+ ],
+ "neda_check": "Aktualisierter Entwurf drafts/kino_sisters_brothers. Auf 29.01. liegt auch der Reserve-Entwurf „Termin vergessen?“ (nur Platzhalter). Teaser nennt Luzie für 05.02."
+}

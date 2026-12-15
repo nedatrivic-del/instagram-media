@@ -82,3 +82,9 @@ November-Reihenfolge (Neda 25.10., abwechselnd Parodontitis/Frauen): 2.11. Diabe
 Zusätzlich: **Do 19.11.2026 10:00 – Parodontitis-Steckbrief „Sie tut nicht weh. Genau das ist ihr Trick.“** (posts/2026-12-xx_showcase_parodontitis-steckbrief, grüner Look, von Neda am 10.11. freigegeben, in Metricool eingeplant). November damit 20/20 – nichts Weiteres einplanen.
 
 - ~~Januar 2027~~ → **vorgezogen auf Fr 20.11.2026 10:00** (statt Kinder-Quiz, das verschoben ist) – Absage-Karussell „Es ist doch nur ein Termin“** (posts/2027-01-xx_marke_absagen, roter Hausstil, 7 Slides; von Neda am 16.11. für Januar bestätigt; Datum beim Januar-Bau festlegen, Vorschlag erste Woche ab 11.01.). Inhaltlich fertig – im Januar-Paket nur noch einplanen.
+
+## Jänner-Batch 2027 (gebaut 15.12.2026, Freigabe im Chat am 20.12.)
+Mo 11.01. Mythos Zahnfleischbluten · Mi 13.01. So-nicht-so Morgenputzen · Fr 15.01. Kino 1 Doc Holliday · Mo 18.01. Text-Reel Krone · Mi 20.01. 3 Fehler Zahnfleisch · Fr 22.01. Kino 2 Django · Mo 25.01. Mythos Zähne im Alter · Mi 27.01. So-nicht-so Brücke · Fr 29.01. Kino 3 Sisters Brothers. Status: awaiting_approval, approval_channel chat-batch, KEINE Metricool-Entwürfe.
+- 4×4-Stand nach Jänner: mythos 2, so_nicht_so 2, text_reel 1, fehler_liste 1. Februar beginnt mit text_reel und fehler_liste.
+- „Ziemlich sympathisch“ entfällt im Jänner (06.01. = Praxisurlaub); nächste Folge Mi 03.02. (ersetzt dort den Test-Slot oder wird mit Neda verschoben).
+- Bauen: `template/brief_build.py` (Brief-Layout aus JSON: carousel / preview / reel), `template/story_twin.py` (Story-Datei aus dem Cover).

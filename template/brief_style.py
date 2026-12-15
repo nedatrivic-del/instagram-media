@@ -138,8 +138,9 @@ def page(n,total,title,body,seed,out,sign=False,arrow=True):
     d.text((219*S,1262*S),'@dentistry.oldtown',font=cav(46,500),fill=SAGE_D)
     img=stamp_logo(img)
     img.resize((W,H),Image.LANCZOS).convert('RGB').save(out,quality=93)
+if __name__!='__main__': sys.argv=[sys.argv[0],None]
 o=sys.argv[1]
-page(1,4,'Mythos oder Fakt?',"Fast alle sagen:\n„Ein bisschen Zahnfleischbluten beim Putzen ist doch ganz ~normal.~“\n\nIch verrate Ihnen etwas …",1,o+'/brief_1.jpg')
-page(2,4,None,"… es ist *nicht* *normal.*\n\n*Gesundes* *Zahnfleisch* *blutet* *nicht.*\n\nMeist steckt eine kleine Entzündung dahinter – ausgelöst durch Belag am Zahnfleischrand. Und die gute Nachricht kommt gleich …",2,o+'/brief_2.jpg')
-page(3,4,'Was hilft?',"✓ Weiterputzen – *sanft*, nicht ~fest~.\n\n✓ Die Zwischenräume *jeden* *Abend* reinigen.\n\n✓ Regelmäßig zur Mundhygiene.\n\nUnd wenn es nicht besser wird …",3,o+'/brief_3.jpg')
-page(4,4,None,"… blutet es länger als *1–2* *Wochen,* schauen wir uns das gemeinsam an.\n\nIn Ruhe, ohne Druck – und mit Zeit für Ihre Fragen.",4,o+'/brief_4.jpg',sign=True,arrow=False)
+if o: page(1,4,'Mythos oder Fakt?',"Fast alle sagen:\n„Ein bisschen Zahnfleischbluten beim Putzen ist doch ganz ~normal.~“\n\nIch verrate Ihnen etwas …",1,o+'/brief_1.jpg')
+if o: page(2,4,None,"… es ist *nicht* *normal.*\n\n*Gesundes* *Zahnfleisch* *blutet* *nicht.*\n\nMeist steckt eine kleine Entzündung dahinter – ausgelöst durch Belag am Zahnfleischrand. Und die gute Nachricht kommt gleich …",2,o+'/brief_2.jpg')
+if o: page(3,4,'Was hilft?',"✓ Weiterputzen – *sanft*, nicht ~fest~.\n\n✓ Die Zwischenräume *jeden* *Abend* reinigen.\n\n✓ Regelmäßig zur Mundhygiene.\n\nUnd wenn es nicht besser wird …",3,o+'/brief_3.jpg')
+if o: page(4,4,None,"… blutet es länger als *1–2* *Wochen,* schauen wir uns das gemeinsam an.\n\nIn Ruhe, ohne Druck – und mit Zeit für Ihre Fragen.",4,o+'/brief_4.jpg',sign=True,arrow=False)

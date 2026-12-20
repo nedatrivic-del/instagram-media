@@ -23,7 +23,7 @@
   "slide_5.jpg"
  ],
  "story": "story_v2.jpg",
- "metricool_id": 476994583,
+ "metricool_id": 477010262,
  "metricool_uuid": "-8576198397014880584",
  "isAiGenerated": false,
  "sources": [
@@ -31,6 +31,5 @@
   "https://www.barmer.de/gesundheit-verstehen/koerper/zahn/zahnfleischbluten-1070856"
  ],
  "neda_check": "„1–2 Wochen“ stammt aus Nedas freigegebenem Brief-Muster.",
- "approved": "2026-12-20 chat",
- "pending": "Metricool still has the old slide_1.jpg; replace with slide_1_v2.jpg after Neda OK"
+ "approved": "2026-12-20 chat"
 }

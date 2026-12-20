@@ -4,7 +4,7 @@
  "slot": "Fr 10:00 · Zahnarzt im Kino",
  "title": "Zahnarzt im Kino 2 – Django Unchained",
  "format": "carousel",
- "status": "awaiting_approval",
+ "status": "scheduled",
  "approval_channel": "chat-batch",
  "look": "kino",
  "test": {
@@ -23,13 +23,14 @@
   "slide_6.jpg"
  ],
  "story": "story.jpg",
- "metricool_id": null,
- "metricool_uuid": null,
+ "metricool_id": 477010368,
+ "metricool_uuid": "5437771039504223014",
  "isAiGenerated": false,
  "sources": [
   "https://www.gradesaver.com/django-unchained/study-guide/summary-the-introduction-and-the-brittle-brothers",
   "https://scrapsfromtheloft.com/movies/django-unchained-transcript/",
   "https://waring.library.musc.edu/exhibits/macaulay/itinerant.php"
  ],
- "neda_check": "Zahn auf der Kutsche: aus Nedas Idee/Filmkenntnis, in den geöffneten Quellen nur „cart“ belegt. Hook mit Globus-Foto aus der Praxis statt Porträt."
+ "neda_check": "Zahn auf der Kutsche: aus Nedas Idee/Filmkenntnis, in den geöffneten Quellen nur „cart“ belegt. Hook mit Globus-Foto aus der Praxis statt Porträt.",
+ "approved": "2026-12-20 chat"
 }

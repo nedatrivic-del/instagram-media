@@ -88,3 +88,8 @@ Mo 11.01. Mythos Zahnfleischbluten · Mi 13.01. So-nicht-so Morgenputzen · Fr 1
 - 4×4-Stand nach Jänner: mythos 2, so_nicht_so 2, text_reel 1, fehler_liste 1. Februar beginnt mit text_reel und fehler_liste.
 - „Ziemlich sympathisch“ entfällt im Jänner (06.01. = Praxisurlaub); nächste Folge Mi 03.02. (ersetzt dort den Test-Slot oder wird mit Neda verschoben).
 - Bauen: `template/brief_build.py` (Brief-Layout aus JSON: carousel / preview / reel), `template/story_twin.py` (Story-Datei aus dem Cover).
+
+**Stand 20.12.2026:** Alle 9 Jänner-Posts von Neda im Chat freigegeben und in Metricool eingeplant (9 von 20). Reel 18.01. ohne Musik eingeplant – Musik mit Neda offen.
+
+## Februar 2027 – Zahnarzt im Kino geht weiter (Neda, 20.12.2026: „svidja mi se ideja da februar jos odradimo kino“)
+Freitage 10:00, Filmstreifen-Look: 05.02. Luzie, der Schrecken der Straße (im Post vom 29.01. angekündigt) · 12.02. Charlie und die Schokoladenfabrik (vor Valentinstag) · 19.02. Cast Away / Hangover „Bitte nicht nachmachen“ · 26.02. Findet Nemo (für Erwachsene erzählt). Vorschlag, Filme einzeln am 20.01. mit Neda bestätigen; Fakten vor dem Bauen prüfen. Max. 3 Posts pro Woche (Mo + Mi + Fr).

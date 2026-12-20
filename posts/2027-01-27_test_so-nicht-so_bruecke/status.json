@@ -4,7 +4,7 @@
  "slot": "Mi 10:00 · 4×4-Test",
  "title": "So, nicht so: Ihre Brücke hat auch eine Unterseite",
  "format": "carousel",
- "status": "awaiting_approval",
+ "status": "scheduled",
  "approval_channel": "chat-batch",
  "look": "brief",
  "format_test": "so_nicht_so",
@@ -24,11 +24,12 @@
   "slide_6_v2.jpg"
  ],
  "story": "story_v2.jpg",
- "metricool_id": null,
- "metricool_uuid": null,
+ "metricool_id": 477010392,
+ "metricool_uuid": "-7491544684702445724",
  "isAiGenerated": false,
  "sources": [
   "https://www.apotheken.de/krankheiten/hintergrundwissen/4178-hilfsmittel-zur-mundhygiene",
   "https://www.wko.at/gewerbe-handwerk/gesundheitsberufe/zahntechniker/zahnpflege"
- ]
+ ],
+ "approved": "2026-12-20 chat"
 }

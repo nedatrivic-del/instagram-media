@@ -4,7 +4,7 @@
  "slot": "Fr 10:00 · Zahnarzt im Kino",
  "title": "Zahnarzt im Kino 3 – The Sisters Brothers",
  "format": "carousel",
- "status": "awaiting_approval",
+ "status": "scheduled",
  "approval_channel": "chat-batch",
  "look": "kino",
  "test": {
@@ -22,12 +22,13 @@
   "slide_5.jpg"
  ],
  "story": "story.jpg",
- "metricool_id": null,
- "metricool_uuid": null,
+ "metricool_id": 477010420,
+ "metricool_uuid": "-5731541027210703309",
  "isAiGenerated": false,
  "sources": [
   "https://www.npr.org/2018/09/21/650508443/two-movies-set-a-century-ago-capture-the-coming-of-modern-age",
   "https://www.2filmcritics.com/amp/the-sisters-brothers"
  ],
- "neda_check": "Aktualisierter Entwurf drafts/kino_sisters_brothers. Auf 29.01. liegt auch der Reserve-Entwurf „Termin vergessen?“ (nur Platzhalter). Teaser nennt Luzie für 05.02."
+ "neda_check": "Aktualisierter Entwurf drafts/kino_sisters_brothers. Auf 29.01. liegt auch der Reserve-Entwurf „Termin vergessen?“ (nur Platzhalter). Teaser nennt Luzie für 05.02.",
+ "approved": "2026-12-20 chat"
 }

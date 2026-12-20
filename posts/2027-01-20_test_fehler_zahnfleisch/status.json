@@ -4,7 +4,7 @@
  "slot": "Mi 10:00 · 4×4-Test",
  "title": "3 Fehler, die Ihr Zahnfleisch nicht mag",
  "format": "carousel",
- "status": "awaiting_approval",
+ "status": "scheduled",
  "approval_channel": "chat-batch",
  "look": "brief",
  "format_test": "fehler_liste",
@@ -24,11 +24,12 @@
   "slide_6.jpg"
  ],
  "story": "story.jpg",
- "metricool_id": null,
- "metricool_uuid": null,
+ "metricool_id": 477010352,
+ "metricool_uuid": "4555861143719792305",
  "isAiGenerated": false,
  "sources": [
   "https://www.gesundheit.gv.at/krankheiten/zaehne/zahnkrankheiten/zahnfleischentzuendung.html"
  ],
- "neda_check": "„oft ganz ohne Schmerzen“ und „Bürste schräg am Rand“: fachlich bitte bestätigen, in den geöffneten Quellen nicht wörtlich belegt."
+ "neda_check": "„oft ganz ohne Schmerzen“ und „Bürste schräg am Rand“: fachlich bitte bestätigen, in den geöffneten Quellen nicht wörtlich belegt.",
+ "approved": "2026-12-20 chat"
 }

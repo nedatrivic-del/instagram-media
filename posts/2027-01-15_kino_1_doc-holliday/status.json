@@ -4,7 +4,7 @@
  "slot": "Fr 10:00 · Zahnarzt im Kino",
  "title": "Zahnarzt im Kino 1 – Doc Holliday",
  "format": "carousel",
- "status": "awaiting_approval",
+ "status": "scheduled",
  "approval_channel": "chat-batch",
  "look": "kino",
  "test": {
@@ -23,11 +23,12 @@
   "slide_6.jpg"
  ],
  "story": "story.jpg",
- "metricool_id": null,
- "metricool_uuid": null,
+ "metricool_id": 477010305,
+ "metricool_uuid": "-4982839555061625624",
  "isAiGenerated": false,
  "sources": [
   "https://www.georgiaencyclopedia.org/articles/history-archaeology/john-henry-doc-holliday-1851-1887/"
  ],
- "neda_check": "Passt „Hand heben heißt: kurze Pause“ für die Ordination?"
+ "neda_check": "Passt „Hand heben heißt: kurze Pause“ für die Ordination?",
+ "approved": "2026-12-20 chat"
 }

@@ -4,7 +4,7 @@
  "slot": "Mi 10:00 · 4×4-Test",
  "title": "So, nicht so: Zähneputzen um 6:45 Uhr",
  "format": "carousel",
- "status": "awaiting_approval",
+ "status": "scheduled",
  "approval_channel": "chat-batch",
  "look": "brief",
  "format_test": "so_nicht_so",
@@ -24,11 +24,12 @@
   "slide_6.jpg"
  ],
  "story": "story.jpg",
- "metricool_id": null,
- "metricool_uuid": null,
+ "metricool_id": 477010283,
+ "metricool_uuid": "-4699694701595374395",
  "isAiGenerated": false,
  "sources": [
   "https://www.nau.ch/news/europa/bei-kronen-besonders-den-rand-pflegen-65786004"
  ],
- "neda_check": "Vor dem Frühstück putzen = Nedas Empfehlung (25.10.2026). Stift-Griff: bitte fachlich bestätigen, keine eigene Quelle geöffnet."
+ "neda_check": "Vor dem Frühstück putzen = Nedas Empfehlung (25.10.2026). Stift-Griff: bitte fachlich bestätigen, keine eigene Quelle geöffnet.",
+ "approved": "2026-12-20 chat"
 }

@@ -16,7 +16,7 @@
  "share_with": "an Eltern oder Partner mit einer Krone",
  "alt_hook": "Kann eine Krone Karies bekommen?",
  "media": [
-  "reel.mp4"
+  "reel_v2.mp4"
  ],
  "story": "story.jpg",
  "metricool_id": 477010325,
@@ -25,6 +25,6 @@
  "sources": [
   "https://www.nau.ch/news/europa/bei-kronen-besonders-den-rand-pflegen-65786004"
  ],
- "neda_check": "Musik erst beim Einplanen wählen (Reel hat noch keinen Ton).",
+ "neda_check": "Eigene Klaviermusik (template/piano_bett.py) eingebaut, Neda hört sie noch an.",
  "approved": "2026-12-20 chat"
 }

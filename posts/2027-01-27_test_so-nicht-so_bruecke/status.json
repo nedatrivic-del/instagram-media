@@ -16,14 +16,14 @@
  "share_with": "an Eltern mit einer Brücke",
  "alt_hook": "Wann haben Sie zuletzt unten durch geputzt?",
  "media": [
-  "slide_1.jpg",
-  "slide_2.jpg",
+  "slide_1_v2.jpg",
+  "slide_2_v2.jpg",
   "slide_3_v2.jpg",
   "slide_4.jpg",
   "slide_5.jpg",
-  "slide_6.jpg"
+  "slide_6_v2.jpg"
  ],
- "story": "story.jpg",
+ "story": "story_v2.jpg",
  "metricool_id": null,
  "metricool_uuid": null,
  "isAiGenerated": false,

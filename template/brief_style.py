@@ -113,6 +113,13 @@ def merge_spans(spans):
         if out and abs(out[-1][2]-s[2])<20 and s[0]-out[-1][1]<40: out[-1]=(min(out[-1][0],s[0]),max(out[-1][1],s[1]),out[-1][2])
         else: out.append(s)
     return out
+def merge_strikes(st):
+    """Neda 20.12.2026: neighbouring struck words on one line get ONE continuous pen stroke, never one per word."""
+    out=[]
+    for a,b,y in st:
+        if out and abs(out[-1][2]-y)<20 and -20<a-out[-1][1]<40: out[-1]=(out[-1][0],b,(out[-1][2]+y)/2)
+        else: out.append((a,b,y))
+    return out
 def page(n,total,title,body,seed,out,sign=False,arrow=True):
     img=paper(seed); d=ImageDraw.Draw(img)
     dry=ImageDraw.Draw(Image.new('RGBA',(W*S,H*S)))
@@ -127,7 +134,7 @@ def page(n,total,title,body,seed,out,sign=False,arrow=True):
         img=highlight(img,a-2,yy-52,b+2,yy-6,seed+30+i,MARK,175)
     d=ImageDraw.Draw(img)
     y,spans=write(d,95,y,T(body),70,seed+1)
-    for i,(a,b,yy) in enumerate(strikes):
+    for i,(a,b,yy) in enumerate(merge_strikes(strikes)):
         wobble(d,[(a-2,yy+9),(b+4,yy-7)],RED,3.2,seed+70+i)
     if sign:
         f=cav(76,600); d.text((95*S,(y+40)*S),'Ihre Zahnärztin Altstadt',font=f,fill=INK)

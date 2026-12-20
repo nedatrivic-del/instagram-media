@@ -29,7 +29,7 @@ def still(i,blank=False):
         k=z/70
         for j,(x0,x1,yy) in enumerate(b.merge_spans(sp)): img=b.highlight(img,x0-2,yy-52*k,x1+2,yy-6*k,sd+30+j,b.MARK,175)
         d=ImageDraw.Draw(img); y,_=b.write(d,95,y,T,z,sd+1,maxw=890)
-        for j,(x0,x1,yy) in enumerate(b.strikes): b.wobble(d,[(x0-2,yy+9),(x1+4,yy-7)],b.RED,3.6,sd+70+j)
+        for j,(x0,x1,yy) in enumerate(b.merge_strikes(b.strikes)): b.wobble(d,[(x0-2,yy+9),(x1+4,yy-7)],b.RED,3.6,sd+70+j)
         if p.get('sign'):
             f=b.cav(80,600); t='Ihre Zahnärztin Altstadt'; d.text((95*S,(y+45)*S),t,font=f,fill=b.INK)
             b.underline(d,95,95+d.textlength(t,font=f)/S,y+138,sd+50,b.SAGE_D,3)

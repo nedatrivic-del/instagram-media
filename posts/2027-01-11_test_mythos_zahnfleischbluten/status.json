@@ -4,7 +4,7 @@
  "slot": "Mo 10:00 · 4×4-Test",
  "title": "Mythos: Bei Zahnfleischbluten lieber nicht putzen?",
  "format": "carousel",
- "status": "awaiting_approval",
+ "status": "scheduled",
  "approval_channel": "chat-batch",
  "look": "brief",
  "format_test": "mythos",
@@ -23,12 +23,13 @@
   "slide_5.jpg"
  ],
  "story": "story.jpg",
- "metricool_id": null,
- "metricool_uuid": null,
+ "metricool_id": 476994583,
+ "metricool_uuid": "-8576198397014880584",
  "isAiGenerated": false,
  "sources": [
   "https://www.gesundheit.gv.at/krankheiten/zaehne/zahnkrankheiten/zahnfleischentzuendung.html",
   "https://www.barmer.de/gesundheit-verstehen/koerper/zahn/zahnfleischbluten-1070856"
  ],
- "neda_check": "„1–2 Wochen“ stammt aus Nedas freigegebenem Brief-Muster."
+ "neda_check": "„1–2 Wochen“ stammt aus Nedas freigegebenem Brief-Muster.",
+ "approved": "2026-12-20 chat"
 }
